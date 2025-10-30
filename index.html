@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <title>WaterDnD</title>
+</head>
+<body>
+    <div class="mid">
+        <div class="top">
+            <div class="tleft">
+                <i class="material-icons" onclick="openNav()">format_list_bulleted</i>
+                <a id="head" href="index.html">WaterDnD</a> <!--This has the logo and make sure it send us back home-->
+            </div>
+            <div class="tright">
+                <a id="host" href="index.html">Become a host</a>
+                <i class="material-icons">language</i>
+                <i class="material-icons">apps</i>
+            </div>
+        </div>
+        <h1>Are you ready to travel and have fun?</h1>
+        <h6>No worries, we gotcha brothers and sisters</h6>
+        <div class="desc">
+            <button onclick="toWhere()">
+                <h2>Where</h2>
+                <p>Any destination</p>
+            </button>
+            <button onclick="toWhen()">
+                <h2>When</h2>
+                <p>Set date</p>
+            </button>
+            <button onclick="toWho()">
+                <h2>Who</h2>
+                <p>Any guest?</p>
+            </button>
+            <button id="search" onclick="toSearch()">
+                <h2>Search</h2>
+                <p>For more</p>
+            </button>
+        </div>
+        <div id="mySidepanel" class="sidepanel">
+            <a href="javascript:void(0)" class="closepan" onclick="closeNav()">X</a>
+            <a href="index.html">Home</a>
+            <a href="index.html">Experiences</a>
+            <a href="index.html">Service</a>
+        </div>
+    </div>
+    <div class="slide">
+        <a href="index.html">Destination to chill in:</a>
+        <div class="slide-container">
+            <a class="prev" onclick="plusSlides(-1,0)"><i class="material-icons">arrow_back</i></a>
+            <div class="mySlides1">
+                <img src="Arthur1.jpeg">
+                <img src="Arthur1.jpeg">
+                <img src="Arthur1.jpeg">
+                <img src="Arthur1.jpeg">
+                <img src="Arthur1.jpeg">
+                <img src="Arthur1.jpeg">
+            </div>
+            <div class="mySlides1">
+                <img src="Table1.jpeg">
+                <img src="Arthur1.jpeg">
+                <img src="Table1.jpeg">
+                <img src="Table1.jpeg">
+                <img src="Arthur1.jpeg">
+                <img src="Table1.jpeg">
+            </div>
+            <div class="mySlides1">
+                <img src="Arthur1.jpeg">
+                <img src="Table1.jpeg">
+                <img src="Arthur1.jpeg">
+                <img src="Table1.jpeg">
+                <img src="Arthur1.jpeg">
+                <img src="Table1.jpeg">
+            </div>
+            <div class="mySlides1">
+                <img src="Table1.jpeg">
+                <img src="Arthur1.jpeg">
+                <img src="Table1.jpeg">
+                <img src="Arthur1.jpeg">
+                <img src="Table1.jpeg">
+                <img src="Arthur1.jpeg">
+            </div>
+            <div class="mySlides1">
+                <img src="Table1.jpeg">
+                <img src="Table1.jpeg">
+                <img src="Table1.jpeg">
+                <img src="Table1.jpeg">
+                <img src="Table1.jpeg">
+                <img src="Table1.jpeg">
+            </div>
+            <a class="next" onclick="plusSlides(1,0)"><i class="material-icons">arrow_forward</i></a>
+        </div>
+        <a href="index.html">Experiences to explore:</a>
+        <div class="slide-container">
+            <a class="prev" onclick="plusSlides(-1,1)"><i class="material-icons">arrow_back</i></a>
+            <div class="mySlides2">
+                <img src="Arthur1.jpeg">
+                <img src="Arthur1.jpeg">
+                <img src="Arthur1.jpeg">
+                <img src="Arthur1.jpeg">
+                <img src="Arthur1.jpeg">
+                <img src="Arthur1.jpeg">
+            </div>
+            <div class="mySlides2">
+                <img src="Table1.jpeg">
+                <img src="Arthur1.jpeg">
+                <img src="Table1.jpeg">
+                <img src="Table1.jpeg">
+                <img src="Arthur1.jpeg">
+                <img src="Table1.jpeg">
+            </div>
+            <div class="mySlides2">
+                <img src="Arthur1.jpeg">
+                <img src="Table1.jpeg">
+                <img src="Arthur1.jpeg">
+                <img src="Table1.jpeg">
+                <img src="Arthur1.jpeg">
+                <img src="Table1.jpeg">
+            </div>
+            <div class="mySlides2">
+                <img src="Table1.jpeg">
+                <img src="Arthur1.jpeg">
+                <img src="Table1.jpeg">
+                <img src="Arthur1.jpeg">
+                <img src="Table1.jpeg">
+                <img src="Arthur1.jpeg">
+            </div>
+            <div class="mySlides2">
+                <img src="Table1.jpeg">
+                <img src="Table1.jpeg">
+                <img src="Table1.jpeg">
+                <img src="Table1.jpeg">
+                <img src="Table1.jpeg">
+                <img src="Table1.jpeg">
+            </div>
+            <a class="next" onclick="plusSlides(1,1)"><i class="material-icons">arrow_forward</i></a>
+        </div>
+        <a href="index.html">Service to provide:</a>
+        <div class="slide-container">
+            <a class="prev" onclick="plusSlides(-1,2)"><i class="material-icons">arrow_back</i></a>
+            <div class="mySlides3">
+                <img src="Arthur1.jpeg">
+                <img src="Arthur1.jpeg">
+                <img src="Arthur1.jpeg">
+                <img src="Arthur1.jpeg">
+                <img src="Arthur1.jpeg">
+                <img src="Arthur1.jpeg">
+            </div>
+            <div class="mySlides3">
+                <img src="Table1.jpeg">
+                <img src="Arthur1.jpeg">
+                <img src="Table1.jpeg">
+                <img src="Table1.jpeg">
+                <img src="Arthur1.jpeg">
+                <img src="Table1.jpeg">
+            </div>
+            <div class="mySlides3">
+                <img src="Arthur1.jpeg">
+                <img src="Table1.jpeg">
+                <img src="Arthur1.jpeg">
+                <img src="Table1.jpeg">
+                <img src="Arthur1.jpeg">
+                <img src="Table1.jpeg">
+            </div>
+            <div class="mySlides3">
+                <img src="Table1.jpeg">
+                <img src="Arthur1.jpeg">
+                <img src="Table1.jpeg">
+                <img src="Arthur1.jpeg">
+                <img src="Table1.jpeg">
+                <img src="Arthur1.jpeg">
+            </div>
+            <div class="mySlides3">
+                <img src="Table1.jpeg">
+                <img src="Table1.jpeg">
+                <img src="Table1.jpeg">
+                <img src="Table1.jpeg">
+                <img src="Table1.jpeg">
+                <img src="Table1.jpeg">
+            </div>
+            <a class="next" onclick="plusSlides(1,2)"><i class="material-icons">arrow_forward</i></a>
+        </div>
+    </div>
+    <div class="recommendation">
+        <h2>Destination recommendation</h2>
+            <button>Hills</button>
+            <button>City</button>
+            <button>Island</button>
+            <button>Nature</button>
+            <button>Affordable Price</button>
+            <button>Extreme</button>
+            <button>Seaside</button>
+    </div>
+    <div class="others">
+        <div class="bottom">
+            <ul>
+                <h2>Support</h2>
+                <li><a href="index.html">Help Centre</a></li>
+                <li><a href="index.html">Report An Issue</a></li>
+                <li><a href="index.html">Disability Support</a></li>
+                <li><a href="index.html">Cancellation options</a></li>
+            </ul>
+        </div>
+        <div class="bottom">
+            <ul>
+                <h2>Hosting</h2>
+                <li><a href="index.html">Host your home</a></li>
+                <li><a href="index.html">Host the experience</a></li>
+                <li><a href="index.html">Host a service</a></li>
+                <li><a href="index.html">Community forum</a></li>
+                <li><a href="index.html">Find a co-host</a></li>
+                <li><a href="index.html">Hosting workshop</a></li>
+            </ul>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

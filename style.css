@@ -1,0 +1,302 @@
+body {
+    background-color: lightcyan;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.sidepanel {
+    width: 0;
+    height: 20em;
+    position: fixed;
+    top: 0;
+    left: 0;
+    margin: 0;
+    background-color: black;
+    opacity: 0.5;
+    overflow: hidden;
+    padding-top: 10em;
+    transition: 0.5s;
+    z-index: 2;
+}
+
+.sidepanel > a {
+    padding: 0.2rem 1rem 1rem;
+    text-decoration: none;
+    font-size: 2em;
+    color: aliceblue;
+    display: block;
+    transition: 0.3s;
+}
+
+.sidepanel > a:hover {
+    font-size: 2.4em;
+    text-shadow: 1px 1px 4px white;
+}
+
+.sidepanel .closepan {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    font-size: 2em;
+}
+
+.top {
+    background-image: linear-gradient(to right, royalblue, turquoise);
+    border-radius: 2rem;
+    position: absolute;
+    z-index: 1;
+    width: 100%;
+    padding: 1em 0;
+    top: 0;
+}
+
+.tleft {
+    float: left;
+}
+
+.tleft > i {
+    height: 1.5rem;
+    width: 1.5rem;
+    border-radius: 8em;
+    border: black 0.1em solid;
+    padding: 0.2rem;
+    background-color: white;
+    margin-left: 0.5em;
+    cursor: pointer;
+    user-select: none;
+}
+
+.tleft > i:hover {
+    background-color: skyblue;
+}
+
+#head {
+    font-weight: bold;
+    padding: 0 1em;
+    font-size: 1.8em;
+    color: ivory;
+    text-shadow: 0 0 8px paleturquoise, 1px 0 blue, -1px 0 blue, 0 1px blue, 0 -1px blue;
+    text-decoration: none;
+}
+
+#head:active {
+    color: cyan;
+}
+
+.tright {
+    float: right;
+    cursor: pointer;
+    user-select: none;
+}
+
+#host {
+    font-size: 1.5em;
+    margin: 0 2rem 0 0;
+    text-decoration: none;
+    color: black;
+    font-weight: 600;
+}
+
+#host:hover {
+    color: whitesmoke;
+    text-shadow: 1px 0 black, -1px 0 black, 0 1px black, 0 -1px black;
+}
+
+#host:active {
+    color: cyan;
+}
+
+.tright > i {
+    height: 1.5rem;
+    width: 1.5rem;
+    border-radius: 8em;
+    border: black 0.1em solid;
+    padding: 0.2rem;
+    background-color: white;
+    margin: 0 1em 0 0;
+}
+
+.tright > i:hover {
+    background-color: lightskyblue;
+}
+
+.desc {
+    border: white 0.2rem solid;
+    border-radius: 4em;
+    margin: 0rem 28rem 6rem 4rem;
+    padding: 1rem 3rem;
+    box-shadow: 4px 4px lightseagreen, -4px -4px darkblue;
+}
+
+.desc > button {
+    color: blue;
+    height: 8rem;
+    width: 16em;
+    border: none;
+    margin: 0;
+}
+
+.desc > button:hover {
+    background-color: grey;
+    cursor: pointer;
+}
+
+#search {
+    background-color: blue;
+    color: white;
+}
+
+#search:hover {
+    background-color: skyblue;
+    color: navy;
+}
+
+.mid {
+    background-image: url("Blue_Skyline.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: bottom;
+    background-attachment: fixed;
+    border-bottom: 0.5em solid deepskyblue;
+    box-shadow: 0 3px darkblue;
+    height: 40em;
+    width: 100%;
+    position: relative;
+    padding-top: 1em;
+    opacity: 90%;
+}
+
+.mid > h1 {
+    margin: 4em 16em 0 4em;
+    font-size: 3rem;
+    color: white;
+    text-shadow: 2px 0 deepskyblue, -2px 0 deepskyblue, 0 2px deepskyblue, 0 -2px deepskyblue;
+}
+
+.mid > h6 {
+    margin: 1em 18em 1em 12em;
+    font-size: 1rem;
+    color: white;
+}
+
+.slide > a {
+    font-size: 2em;
+    font-weight: bold;
+    margin-left: 1em;
+    text-decoration: none;
+    color: royalblue;
+}
+
+.slide > a:hover {
+    color: mediumpurple;
+    text-shadow: 1px 1px thistle, -1px -1px thistle;
+}
+
+.slide > a:active {
+    color: cyan;
+    text-shadow: -1px -1px red, 1px 1px purple;
+}
+
+.slide-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.mySlides1, .mySlides2, .mySlides3 {
+    display: none;
+    margin: 3em 0;
+}
+
+.mySlides1 > img, .mySlides2 > img, .mySlides3 > img {
+    height: 12em; 
+    width: 12em;
+    margin: 0 1rem;
+    border-radius: 1rem;
+    transition: ease-in 0.2s;
+    user-select: none;
+}
+
+.mySlides1 > img:hover, .mySlides2 > img:hover, .mySlides3 > img:hover {
+    height: 13em;
+    width: 13em;
+    opacity: 0.6;
+}
+
+.prev, .next {
+    border: 0.1rem silver solid;
+    border-radius: 10%;
+    text-align: center;
+    user-select: none;
+    transition: 1s;
+}
+
+.prev:hover, .next:hover {
+    background-color: white;
+    opacity: 60%;
+    text-shadow: 1px 1px cyan, -1px -1px red;
+    box-shadow: 1px 1px cyan, -1px -1px red;
+    cursor: pointer;
+}
+
+.recommendation {
+    margin: 1em 3em 4em 4em;
+    background-color: lightcyan;
+    padding: 0 6em 2em 2em;
+    border: dodgerblue solid 2px;
+}
+
+.recommendation > button {
+    padding: 1rem 2rem;
+    font-size: 2rem;
+    border: 1px solid deepskyblue;
+    transition: 0.5s;
+}
+
+.recommendation > button:hover {
+    background-color: deepskyblue;
+    color: white;
+    text-shadow: 2px 2px blue;
+    cursor: pointer;
+}
+
+.others {
+    background-color: floralwhite;
+    margin: 2em 0 0 0;
+    display: flex;
+    justify-content: space-evenly;
+    border-top: gray solid 0.5em;
+}
+
+.bottom {
+    margin: 4em 1em 0;
+    padding: 2em 0;
+}
+
+.bottom > ul {
+    list-style: none;
+}
+
+.bottom > ul > h2 {
+    font-size: 2em;
+}
+
+.bottom > ul > li {
+    margin: 2rem 0 0 0;
+}
+
+.bottom > ul > li > a {
+    font-size: 1.5em;
+    color: darkslategray;
+    transition: 0.2s;
+}
+
+.bottom > ul > li > a:hover {
+    font-size: 1.6em;
+    text-shadow: 1px 1px lightblue;
+}
+
+.bottom > ul > li > a:active {
+    color: lightskyblue;
+}
